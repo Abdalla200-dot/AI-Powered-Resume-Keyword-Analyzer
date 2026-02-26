@@ -38,6 +38,12 @@
           <div id="scoreBarInner"></div>
         </div>
 
+        <div class="stats-grid">
+          <div><span>Keyword recall</span><strong id="keywordRecall">0%</strong></div>
+          <div><span>ATS readiness</span><strong id="atsReadiness">Needs work</strong></div>
+          <div><span>Priority gaps</span><strong id="priorityGapCount">0</strong></div>
+        </div>
+
         <div class="keywords-block">
           <div>
             <h4>Present keywords</h4>
@@ -47,12 +53,30 @@
             <h4>Missing keywords</h4>
             <div id="missing" class="keywords-scroller"></div>
           </div>
+          <div>
+            <h4>High-priority missing keywords</h4>
+            <div id="priorityMissing" class="keywords-scroller"></div>
+          </div>
         </div>
 
         <div class="tips">
           <h4>Smart tips</h4>
           <ul id="tipsList"></ul>
         </div>
+      </div>
+
+      <div class="results-card ai-assistant">
+        <h4>AI Writing Assistant</h4>
+        <p class="assistant-note">Generate stronger bullet points using your missing keywords.</p>
+        <div class="field">
+          <label for="bulletInput">Current bullet point</label>
+          <textarea id="bulletInput" placeholder="Example: Built dashboards for stakeholders."></textarea>
+        </div>
+        <div class="assistant-controls">
+          <button id="rewriteBulletBtn" class="secondary-btn">Rewrite with AI</button>
+          <button id="copySuggestionBtn" class="secondary-btn">Copy suggestion</button>
+        </div>
+        <div id="aiSuggestion" class="ai-output">Run analysis and add a bullet point to get an AI rewrite.</div>
       </div>
 
       <p class="footer-note">
@@ -64,4 +88,3 @@
 
 <!-- pdf.js from CDN -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.14.305/pdf.min.js"></script>
-
